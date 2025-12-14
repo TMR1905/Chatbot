@@ -1,0 +1,28 @@
+Create this file inside `knowledge_base/`:
+```
+PRODUCT CATALOG - TechStyle
+
+PHONE CASES:
+- ProGuard Case ($29.99): Military-grade protection, available for iPhone and Samsung
+- SlimShell Case ($19.99): Ultra-thin design, lightweight protection
+- EcoCase ($24.99): Made from recycled materials, biodegradable
+- Colors available: Black, White, Navy Blue, Forest Green, Rose Pink
+
+LAPTOP BAGS:
+- CommutePro Backpack ($79.99): Fits 15" laptops, waterproof, USB charging port
+- SleeveGuard ($34.99): Slim laptop sleeve, memory foam padding, fits 13-15"
+- WeekendTripper ($99.99): Travel backpack with laptop compartment, TSA-friendly
+
+CHARGERS & CABLES:
+- PowerHub 65W ($49.99): Fast charger for laptops and phones, 3 ports
+- MagCharge Wireless Pad ($29.99): 15W fast wireless charging
+- BraidedCable USB-C ($14.99): 6ft, reinforced cable, 2-year warranty
+- CarCharge Duo ($24.99): Car charger with 2 USB ports
+
+HEADPHONES:
+- SoundWave Pro ($149.99): Over-ear, noise cancelling, 30hr battery
+- BudsPro Wireless ($89.99): True wireless earbuds, water resistant
+- SportBuds ($59.99): Workout earbuds, secure fit, sweat proof
+
+WARRANTY:
+All TechStyle products come with a 1-year warranty against manufacturing defects.
